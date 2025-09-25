@@ -1,0 +1,218 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr & Mrs. Red Flags vs Green Flags</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"></link>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .glow-effect {
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.7);
+            transition: all 0.3s ease;
+        }
+        
+        .color-transition {
+            animation: colorShift 2s ease infinite alternate;
+        }
+        
+        @keyframes colorShift {
+            0% { filter: hue-rotate(0deg); }
+            100% { filter: hue-rotate(360deg); }
+        }
+        
+        .image-container {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 1000;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+            max-width: 80%;
+            max-height: 80%;
+            overflow: auto;
+            display: none;
+        }
+        
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 999;
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+    <div class="container mx-auto px-4 py-8">
+        <h1 class="text-4xl font-bold text-center mb-12">Mr. & Mrs. Red Flags vs Green Flags</h1>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Red Flags Table -->
+            <div class="bg-red-900 rounded-lg p-6 shadow-xl">
+                <h2 class="text-2xl font-semibold mb-4 text-red-300">Red Flags</h2>
+                <table class="w-full">
+                    <tbody>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Ex</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Ex Kinasal Kay Third Party</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. May Sabit</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Bisto</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Hindi Makamove On Kasi May Iba</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Adultery</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Monogamy</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Bigamy</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Close Relationship</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Jealous</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Marriage 1 is to 1 only</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Break Up</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Heartaches</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Divorce</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Annulment</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Not Faithful and Disloyalty</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Rejection</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Hindi Makamove On</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Iwan let go pass</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Maling tao</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Immature</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Ayaw</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Napapalitan</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Temporary</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Platonic friendzones</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Utak</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Iyak nagdradrama kasi may iba.</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Tanga</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Baliw</td></tr>
+                        <tr><td class="py-2 hover:bg-red-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Selos</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Green Flags Table -->
+            <div class="bg-green-900 rounded-lg p-6 shadow-xl">
+                <h2 class="text-2xl font-semibold mb-4 text-green-300">Green Flags</h2>
+                <table class="w-full">
+                    <tbody>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Third Party</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Third Wheel</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Rebound</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Concubinage</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Polygamy</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Open Relationship</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. No Jealous</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. No Marriage</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. No Break Ups</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. No Heartaches</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. No Exes</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. No Divorce</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. No Annulment</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. No Marriage But Faithful And Loyal</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. No Fool</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Bago vs. Ex</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Bagong Taon Bagong Ex</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Acceptance</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Move On</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Stay</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Tamang tao</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Mature</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Gusto</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Hindi Napapalitan</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Permanent</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Committed relationships</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Utak at Puso</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Walang drama.</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Hindi Tanga.</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Hindi Baliw.</td></tr>
+                        <tr><td class="py-2 hover:bg-green-800 cursor-pointer transition-all duration-200">Mr. & Mrs. Hindi Selos</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image Container -->
+    <div class="overlay" id="overlay"></div>
+    <div class="image-container" id="imageContainer">
+        <span class="absolute top-2 right-2 text-2xl cursor-pointer" onclick="closeImage()">&times;</span>
+        <img id="displayedImage" src="" alt="" class="max-w-full h-auto">
+    </div>
+
+    <script>
+        // Add click event listeners to all table rows
+        document.querySelectorAll('tbody tr td').forEach(item => {
+            item.addEventListener('click', function() {
+                const text = this.textContent.trim();
+                showImage(text);
+                speakText(text);
+                applyEffects(this);
+            });
+        });
+
+        // Function to show image
+        function showImage(text) {
+            const overlay = document.getElementById('overlay');
+            const imageContainer = document.getElementById('imageContainer');
+            const displayedImage = document.getElementById('displayedImage');
+            
+            // Generate a simple hash from the text to get a consistent image
+            const seed = text.split(' ').join('');
+            const imageUrl = `https://picsum.photos/seed/${seed}/600/400.jpg`;
+            
+            displayedImage.src = imageUrl;
+            overlay.style.display = 'block';
+            imageContainer.style.display = 'block';
+        }
+
+        // Function to close image
+        function closeImage() {
+            document.getElementById('overlay').style.display = 'none';
+            document.getElementById('imageContainer').style.display = 'none';
+        }
+
+        // Function to apply visual effects
+        function applyEffects(element) {
+            element.classList.add('glow-effect', 'color-transition');
+            
+            setTimeout(() => {
+                element.classList.remove('glow-effect', 'color-transition');
+            }, 2000);
+        }
+
+        // Text-to-Speech function
+        function speakText(text) {
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                
+                // Get available voices
+                const voices = speechSynthesis.getVoices();
+                
+                // Try to find a Filipino voice, otherwise use default
+                const filipinoVoice = voices.find(voice => 
+                    voice.lang.includes('fil') || voice.name.toLowerCase().includes('filipino')
+                ) || voices[0];
+                
+                utterance.voice = filipinoVoice;
+                utterance.rate = 0.9;
+                utterance.pitch = 1;
+                
+                speechSynthesis.speak(utterance);
+            } else {
+                console.log("Speech synthesis not supported");
+            }
+        }
+
+        // Close image when clicking outside
+        document.getElementById('overlay').addEventListener('click', closeImage);
+    </script>
+</body>
+</html>
